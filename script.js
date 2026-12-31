@@ -45,23 +45,3 @@ if (visual && motionButton) {
 document.querySelectorAll('[data-team-group]').forEach(group => {
   group.hidden = !group.querySelector('.member-card');
 });
-
-// Native details keeps topic navigation usable without JavaScript.
-const researchDisclosure = document.querySelector('.research-disclosure');
-if (researchDisclosure) {
-  navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-    researchDisclosure.open = false;
-  }));
-  document.addEventListener('click', event => {
-    if (!researchDisclosure.contains(event.target)) researchDisclosure.open = false;
-  });
-  document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && researchDisclosure.open) {
-      researchDisclosure.open = false;
-      // Preserve the mobile-menu focus restoration when it also closes.
-      if (menuButton.getAttribute('aria-expanded') === 'true' || !menuButton.contains(document.activeElement)) {
-        researchDisclosure.querySelector('summary').focus();
-      }
-    }
-  });
-}
