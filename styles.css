@@ -244,3 +244,24 @@
 @media(max-width:1100px){.research-menu-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:25px 40px}.research-direction{gap:32px}}
 @media(max-width:760px){.research-nav{flex-wrap:wrap;width:100%;justify-content:space-between}.research-disclosure[open]{width:100%}.research-disclosure summary{width:44px;margin-left:auto}.research-menu{position:static;box-shadow:none;margin:8px 0 0;padding:24px 0;max-height:65vh}.research-menu-grid{gap:24px}.research-hero{padding-top:48px}.research-hero h1{font-size:clamp(39px,7.7vw,60px)}.research-hero-intro{font-size:16px;margin:25px 0 32px}.research-jumps{gap:0 24px}.research-jumps a{font-size:11px}.research-direction{grid-template-columns:minmax(0,1fr);gap:28px;padding:32px 0}.research-direction-visual{max-width:540px;width:100%}.research-direction h3{font-size:28px}.application-list{grid-template-columns:minmax(0,1fr);gap:0}.research-overview-grid{grid-template-columns:minmax(0,1fr);gap:35px}.research-overview-grid article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:0 24px}.research-overview-grid img{grid-row:1/4;margin:0}.research-overview-grid h3{font-size:23px}.research-overview-foot{flex-direction:column;align-items:flex-start}.research-overview-foot p{margin:0}.research-highlights{grid-template-columns:minmax(0,1fr)}.topic-heading{padding-top:36px}.topic-tagline{font-size:20px}.topic-intro{font-size:15px}.topic-contribution{padding:25px}.research-people{gap:18px}}
 @media(max-width:520px){.research-menu-grid{grid-template-columns:minmax(0,1fr)}.research-overview-grid article{display:block}.research-overview-grid img{margin-bottom:22px}.research-people{grid-template-columns:minmax(0,1fr)}.research-highlights article>div{padding:24px}.research-jumps{gap:0 18px}.research-hero h1{font-size:clamp(35px,8.5vw,43px)}}
+
+/* Scientific explanations keep labels outside the SVG so they remain readable on phones. */
+.research-themes-label{font-size:12px;font-weight:650;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin:0 0 22px}
+.topic-explainer{margin:0 0 42px}
+.topic-explainer>.eyebrow{color:var(--blue);font-size:10px;margin:0 0 13px}
+.topic-explainer>h2{font-size:clamp(27px,2.6vw,35px);line-height:1.2;margin:0 0 25px;max-width:700px}
+.topic-figure{margin:0}
+.figure-stages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;list-style:none;margin:0;padding:0}
+.figure-stages>li{min-width:0;background:var(--pale);border:1px solid var(--line)}
+.figure-stages svg{display:block;width:100%;height:auto}
+.figure-stage-copy{padding:19px 17px 22px}
+.figure-step{display:block;font-size:10px;letter-spacing:.12em;color:var(--blue);margin:0 0 8px}
+.figure-stage-copy h3{font-size:17px;line-height:1.35;font-weight:600;letter-spacing:-.02em;margin:0 0 10px}
+.figure-stage-copy p{font-size:12px;line-height:1.8;color:var(--muted);margin:0}
+.topic-figure figcaption{font-size:12px;line-height:1.8;color:var(--muted);margin:19px 0 0;max-width:800px}
+.topic-figure figcaption span{display:block;font-size:10px;margin-top:5px}
+.publication-kind{display:inline-block;font-size:10px;font-weight:600;letter-spacing:.04em;color:var(--blue);background:var(--pale);border:1px solid var(--line);padding:3px 8px;margin-bottom:9px;border-radius:3px}
+.profile-publications .publication-context{font-size:12px;line-height:1.75;color:var(--muted);margin:10px 0 0}
+.profile-section .publication-scope{font-size:13px;line-height:1.8;color:var(--muted);margin:-8px 0 22px}
+@media(max-width:1100px) and (min-width:761px){.figure-stages{grid-template-columns:minmax(0,1fr)}.figure-stages>li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.figure-stage-copy{padding:18px}.figure-stages svg{height:100%;object-fit:contain;background:var(--navy)}}
+@media(max-width:650px){.figure-stages{grid-template-columns:minmax(0,1fr);gap:20px}.figure-stage-copy{padding:22px}.figure-stage-copy h3{font-size:20px}.figure-stage-copy p{font-size:14px}.figure-step{font-size:11px}.topic-figure figcaption{font-size:13px}.topic-figure figcaption span{font-size:11px}}
