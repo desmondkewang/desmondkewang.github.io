@@ -34,13 +34,13 @@
 .lead-card .person-appointment{max-width:310px}
 .lead-card .person-bio>p:first-child{font-size:17px}
 .lead-card .profile-link{margin-top:4px}
-.profile-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:42px 0 0;padding:26px 0 28px;border-block:1px solid var(--line)}
-.profile-metrics>div{display:flex;flex-direction:column;min-width:0;padding:0 28px}
-.profile-metrics>div:first-child{padding-left:0}
-.profile-metrics>div+div{border-left:1px solid var(--line)}
-.profile-metrics dd{order:-1;margin:0 0 12px;font-size:clamp(29px,3.6vw,46px);line-height:1.1;font-weight:550;letter-spacing:-.045em;color:var(--blue)}
-.profile-metrics dt{font-size:13px;line-height:1.6;font-weight:600}
-.profile-metrics dt span{display:block;max-width:270px;margin-top:5px;color:var(--muted);font-size:11px;font-weight:400}
+
+
+
+
+
+
+
 .people-more{display:flex;justify-content:space-between;gap:20px;margin-top:28px}
 .people-more .text-link,.profile-end-links .text-link{color:var(--blue);border-color:#9dbce9}
 .people-more .text-link:hover,.profile-end-links .text-link:hover{color:var(--navy);border-color:var(--navy)}
@@ -91,6 +91,37 @@
 .leadership-list dd{font-size:14px;line-height:1.8;color:var(--muted);margin:0}
 .leadership-list a{color:var(--blue);text-underline-offset:4px}
 .profile-end-links{display:flex;flex-wrap:wrap;gap:24px 36px;margin-top:42px;border-top:1px solid var(--line);padding-top:26px}
-@media(max-width:960px){.profile-layout{gap:35px;grid-template-columns:170px minmax(0,1fr)}.join-inner{gap:50px}.profile-metrics>div{padding-inline:20px}.profile-wordmark{padding:20px}.member-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:760px){.people-directory{padding-block:42px 50px}.page-intro{margin-bottom:44px}.page-intro>p:last-child{font-size:15px}.lead-card .person-identity h2,.lead-card .person-identity h3{font-size:30px}.lead-card .person-bio>p:first-child{font-size:16px}.profile-metrics{grid-template-columns:minmax(0,1fr);padding-block:0;margin-top:30px}.profile-metrics>div,.profile-metrics>div:first-child{padding:22px 0}.profile-metrics>div+div{border-left:0;border-top:1px solid var(--line)}.profile-metrics dd{font-size:36px;margin-bottom:9px}.profile-metrics dt span{max-width:none}.people-more{flex-wrap:wrap}.join-section{padding-block:52px}.join-inner{grid-template-columns:1fr;gap:30px}.join-section p:not(.eyebrow){font-size:14px}.join-actions{gap:16px}.profile-heading{grid-template-columns:1fr;padding-top:30px}.profile-wordmark{display:none}.profile-heading .person-appointment{font-size:15px;max-width:420px}.profile-heading .person-affiliation{font-size:13px}.profile-layout{grid-template-columns:1fr;gap:30px;padding-block:32px 55px}.profile-nav{position:static;flex-direction:row;flex-wrap:wrap;gap:0 20px}.profile-nav .eyebrow{width:100%;margin-bottom:5px}.profile-nav a{width:auto;min-height:44px}.vision-panel{padding:26px 23px}.vision-panel h2{font-size:30px}.profile-section{margin-top:36px}.profile-section>h2{font-size:25px;margin-bottom:20px}.profile-section>p{font-size:14px}.team-group{margin-top:42px}.profile-end-links{gap:15px}}
+@media(max-width:960px){.profile-layout{gap:35px;grid-template-columns:170px minmax(0,1fr)}.join-inner{gap:50px}.profile-wordmark{padding:20px}.member-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.people-directory{padding-block:42px 50px}.page-intro{margin-bottom:44px}.page-intro>p:last-child{font-size:15px}.lead-card .person-identity h2,.lead-card .person-identity h3{font-size:30px}.lead-card .person-bio>p:first-child{font-size:16px}.people-more{flex-wrap:wrap}.join-section{padding-block:52px}.join-inner{grid-template-columns:1fr;gap:30px}.join-section p:not(.eyebrow){font-size:14px}.join-actions{gap:16px}.profile-heading{grid-template-columns:1fr;padding-top:30px}.profile-wordmark{display:none}.profile-heading .person-appointment{font-size:15px;max-width:420px}.profile-heading .person-affiliation{font-size:13px}.profile-layout{grid-template-columns:1fr;gap:30px;padding-block:32px 55px}.profile-nav{position:static;flex-direction:row;flex-wrap:wrap;gap:0 20px}.profile-nav .eyebrow{width:100%;margin-bottom:5px}.profile-nav a{width:auto;min-height:44px}.vision-panel{padding:26px 23px}.vision-panel h2{font-size:30px}.profile-section{margin-top:36px}.profile-section>h2{font-size:25px;margin-bottom:20px}.profile-section>p{font-size:14px}.team-group{margin-top:42px}.profile-end-links{gap:15px}}
 @media(max-width:480px){.member-grid{grid-template-columns:1fr}.profile-heading h1{font-size:38px}.people-more{gap:12px 24px}}
+
+/* Research fellows and prominent joining links */
+.site-header nav{gap:22px}
+.site-header nav .nav-contact{padding:12px 0;border:0}
+.site-header nav .nav-join{display:inline-flex;align-items:center;gap:14px;min-height:44px;padding:10px 16px;background:var(--cyan);color:var(--navy);border:1px solid var(--cyan);border-radius:3px;white-space:nowrap}
+.site-header nav .nav-join:hover{background:#8cebf0;color:var(--navy);border-color:#8cebf0}
+.people-intro{display:flex;align-items:center;justify-content:space-between;gap:36px;max-width:none}
+.page-intro-copy{max-width:720px}
+.page-intro-copy>p:last-child{font-size:17px;line-height:1.7;color:var(--muted);max-width:620px;margin:23px 0 0}
+.join-top{flex-shrink:0;min-width:160px}
+.member-card{display:flex;flex-direction:column;padding:26px 25px 20px;background:var(--pale);border:1px solid var(--line);border-top:3px solid var(--cyan);border-radius:3px}
+.member-card-heading{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.member-initials{display:flex;align-items:center;justify-content:center;flex-shrink:0;width:42px;height:42px;border:1px solid #bfd1ed;border-radius:50%;color:var(--blue);font-size:13px;letter-spacing:.04em;font-weight:600;background:white}
+.member-card .member-role{margin:0;color:var(--blue);font-size:10px;font-weight:650;letter-spacing:.08em;text-transform:uppercase}
+.member-card h3{font-size:23px;line-height:1.25;letter-spacing:-.025em;margin:0 0 16px}
+.member-card .member-summary{font-size:14px;line-height:1.8;margin:0 0 20px}
+.member-links{margin-top:auto;gap:0 18px;border-top:1px solid var(--line);padding-top:9px}
+.team-preview{margin-top:38px;padding-top:25px;border-top:1px solid var(--line)}
+.team-preview h3{margin:0 0 15px;font-size:15px;font-weight:600}
+.team-preview ul{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;padding:0;margin:0}
+.team-preview a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:48px;padding:9px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:13px;color:var(--muted)}
+.team-preview a:hover{color:var(--blue);border-color:var(--blue)}
+.team-preview a span{color:var(--blue)}
+.people-more{align-items:center}
+.join-section{border-top:5px solid var(--cyan)}
+.join-section h2{font-size:clamp(44px,5.5vw,70px);letter-spacing:-.05em}
+.join-section .join-invitation{font-size:22px;line-height:1.4;color:white;margin-top:18px}
+@media(max-width:1280px){.brand-name{display:none}}
+@media(max-width:960px){.member-card{padding-inline:22px}.team-preview ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.site-header nav{gap:8px 22px}.people-intro{align-items:flex-start;flex-direction:column;gap:24px}.page-intro-copy>p:last-child{font-size:15px}.join-top{min-width:150px}.member-card{padding:24px 22px 18px}.member-card h3{font-size:23px}.member-card .member-summary{font-size:14px}.join-section .join-invitation{font-size:20px}}
+@media(max-width:480px){.team-preview ul{grid-template-columns:1fr}}
