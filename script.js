@@ -21,20 +21,27 @@ document.addEventListener('keydown', event => {
 
 const visual = document.querySelector('.hero-visual');
 const motionButton = document.querySelector('.motion-toggle');
-const motionLabel = motionButton.querySelector('span');
-const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-let manuallyPaused = false;
-function syncMotion() {
-  visual.classList.toggle('animation-paused', manuallyPaused || reducedMotion.matches);
-  motionButton.hidden = reducedMotion.matches;
-  motionButton.setAttribute('aria-pressed', String(manuallyPaused));
-  const label = manuallyPaused ? 'Play animation' : 'Pause animation';
-  motionLabel.textContent = label;
-  motionButton.setAttribute('aria-label', label);
-}
-motionButton.addEventListener('click', () => {
-  manuallyPaused = !manuallyPaused;
+if (visual && motionButton) {
+  const motionLabel = motionButton.querySelector('span');
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let manuallyPaused = false;
+  function syncMotion() {
+    visual.classList.toggle('animation-paused', manuallyPaused || reducedMotion.matches);
+    motionButton.hidden = reducedMotion.matches;
+    motionButton.setAttribute('aria-pressed', String(manuallyPaused));
+    const label = manuallyPaused ? 'Play animation' : 'Pause animation';
+    motionLabel.textContent = label;
+    motionButton.setAttribute('aria-label', label);
+  }
+  motionButton.addEventListener('click', () => {
+    manuallyPaused = !manuallyPaused;
+    syncMotion();
+  });
+  reducedMotion.addEventListener('change', syncMotion);
   syncMotion();
+}
+
+// A team category appears only after real member cards have been added.
+document.querySelectorAll('[data-team-group]').forEach(group => {
+  group.hidden = !group.querySelector('.member-card');
 });
-reducedMotion.addEventListener('change', syncMotion);
-syncMotion();
