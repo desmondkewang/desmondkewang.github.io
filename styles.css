@@ -507,3 +507,40 @@
 @media(max-width:1100px){.site-header .header-inner{flex-wrap:wrap;padding-block:22px}.site-header nav{gap:12px 22px}.flat-profile{grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:36px}.flat-profile-content .interest-list,.flat-profile-content .recognition-list{grid-template-columns:1fr}}
 @media(min-width:761px) and (max-width:1100px){.site-header nav{width:100%;justify-content:flex-start;border-top:1px solid var(--line);padding-top:12px}}
 @media(max-width:760px){.site-header .header-inner{justify-content:space-between;gap:0;padding-block:17px}.site-header nav{justify-content:flex-start;gap:8px 24px}.site-header nav .nav-join{padding:10px 16px}.flat-profile{grid-template-columns:1fr;gap:32px;padding:36px 0}.flat-portrait{width:180px}.flat-profile-identity h2,.flat-profile-identity h3{font-size:1.875rem}.flat-profile-content .vision-panel{padding:24px}.flat-profile-content .profile-section{margin-top:28px;padding-top:24px}.people-page-nav,.fellow-jumps{gap:4px 22px}.flat-group-heading{margin-top:44px}.hero h1{font-size:clamp(2.5rem,10vw,4rem)}.hero .eyebrow{letter-spacing:.04em}.hero-foot .science-flow{gap:8px 12px;letter-spacing:.02em}.lab-opening-photo figcaption{font-size:1rem}.capability-media>a{height:auto}.contact-section h2{overflow-wrap:anywhere}}
+
+
+/* Focused biographies and a single, searchable publication library. */
+.fellow-profile .fellow-biography{margin-top:0;padding-top:0;border-top:0}
+.fellow-profile .person-links a{overflow-wrap:anywhere}
+.publications-intro{padding-block:64px 42px;max-width:1240px}
+.publications-intro h1{font-size:clamp(2.75rem,5vw,4.5rem);line-height:1.1;letter-spacing:-.025em;margin:0 0 26px}
+.publications-intro h1 span{color:var(--blue)}
+.publications-intro>p:not(.eyebrow){max-width:78ch;font-size:1.125rem;line-height:1.7;color:var(--muted)}
+.publications-intro .publications-lead{font-size:1.5rem;line-height:1.5;color:var(--navy);max-width:50ch}
+.publications-intro .publications-provenance{font-size:1rem;line-height:1.65;margin-top:28px}
+.publications-provenance a,.publication-entry a{text-underline-offset:4px;text-decoration-color:#9bb8df}
+.publications-provenance a:hover,.publication-entry a:hover{color:var(--blue)}
+.publication-library{padding-bottom:80px}
+.publication-library>h2{font-size:1.75rem;line-height:1.3;margin:12px 0 24px}
+.publication-filters{display:grid;grid-template-columns:minmax(0,2fr) minmax(120px,.65fr) minmax(160px,1fr) auto;gap:18px;align-items:end;padding:26px;background:var(--pale);border:1px solid var(--line);border-radius:4px}
+.publication-filters>div{min-width:0}
+.publication-filters label{display:block;font-size:1rem;line-height:1.5;font-weight:700;margin-bottom:8px}
+.publication-filters input,.publication-filters select{width:100%;min-width:0;min-height:48px;padding:10px 12px;border:1px solid #8b99ad;border-radius:3px;background:white;color:var(--navy);font:1rem/1.5 var(--sans)}
+.publication-filters input:focus-visible,.publication-filters select:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.publication-reset{background:white;color:var(--navy);border-color:#8b99ad;white-space:nowrap}
+.publication-reset:hover{background:#e5edf8}
+.publication-count{font-size:1rem;color:var(--muted);margin:22px 0 30px}
+.publication-year-group{display:grid;grid-template-columns:110px minmax(0,1fr);gap:32px;border-top:1px solid var(--line);padding-top:28px}
+.publication-year-group>h2{font-size:2rem;line-height:1.3;color:var(--blue);margin:0}
+.publication-list{list-style:none;padding:0;margin:0}
+.publication-entry{padding:0 0 30px;margin:0 0 28px;border-bottom:1px solid var(--line)}
+.publication-entry:last-child{border-bottom:0;margin-bottom:0}
+.publication-kind{font-size:1rem;line-height:1.5;color:var(--muted);margin:0 0 8px}
+.publication-entry h3{font-size:1.25rem;line-height:1.45;font-weight:700;letter-spacing:0;margin:0 0 12px;overflow-wrap:anywhere}
+.publication-authors{font-size:1.125rem;line-height:1.65;margin:0 0 8px;color:var(--muted)}
+.publication-venue{font-size:1rem;line-height:1.65;margin:0 0 12px;color:var(--muted)}
+.publication-source{font-size:1rem;line-height:1.5;font-weight:700}
+.publication-empty{padding:30px;background:var(--pale);font-size:1.125rem}
+.publication-preview{margin-bottom:30px}
+@media(max-width:960px){.publication-filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.publication-search{grid-column:1/-1}.publication-reset{justify-self:start;grid-column:1/-1}.publication-year-group{grid-template-columns:80px minmax(0,1fr);gap:24px}}
+@media(max-width:600px){.publications-intro{padding-top:40px}.publication-filters{padding:20px;gap:18px;grid-template-columns:minmax(0,1fr)}.publication-year-group{grid-template-columns:minmax(0,1fr);gap:22px}.publication-entry h3{font-size:1.125rem}.publication-authors{font-size:1.125rem}.publication-library{padding-bottom:48px}}
