@@ -4,23 +4,23 @@
   if (!form) return;
   const query = document.querySelector('#publication-query');
   const year = document.querySelector('#publication-year');
-  const type = document.querySelector('#publication-type');
+  const member = document.querySelector('#publication-member');
   const count = document.querySelector('#publication-count');
   const empty = document.querySelector('#publication-empty');
   const normalise = value => value.normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const groups = [...document.querySelectorAll('.publication-year-group')];
   const entries = [...document.querySelectorAll('.publication-entry')].map(element => ({
     element,
-    text: normalise(element.textContent),
+    text: normalise(element.textContent + ' ' + element.dataset.members.replace(/-/g, ' ')),
     year: element.dataset.year,
-    kind: element.dataset.kind
+    members: element.dataset.members.split(' ')
   }));
   function filter() {
     const terms = normalise(query.value.trim()).split(/\s+/).filter(Boolean);
     let visible = 0;
     entries.forEach(entry => {
       const matches = (!year.value || entry.year === year.value) &&
-        (!type.value || entry.kind === type.value) &&
+        (!member.value || entry.members.includes(member.value)) &&
         terms.every(term => entry.text.includes(term));
       entry.element.hidden = !matches;
       if (matches) visible += 1;
@@ -37,7 +37,7 @@
   form.addEventListener('reset', () => {
     query.value = '';
     year.value = '';
-    type.value = '';
+    member.value = '';
     filter();
   });
   filter();

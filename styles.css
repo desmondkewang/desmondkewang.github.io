@@ -544,3 +544,41 @@
 .publication-preview{margin-bottom:30px}
 @media(max-width:960px){.publication-filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.publication-search{grid-column:1/-1}.publication-reset{justify-self:start;grid-column:1/-1}.publication-year-group{grid-template-columns:80px minmax(0,1fr);gap:24px}}
 @media(max-width:600px){.publications-intro{padding-top:40px}.publication-filters{padding:20px;gap:18px;grid-template-columns:minmax(0,1fr)}.publication-year-group{grid-template-columns:minmax(0,1fr);gap:22px}.publication-entry h3{font-size:1.125rem}.publication-authors{font-size:1.125rem}.publication-library{padding-bottom:48px}}
+
+
+/* Separate sections with quiet colour fields and direct headings. */
+.section-white{background:#fff}
+.section-blue{background:#f0f5fb}
+.section-heading{display:block}
+.section-heading>div{max-width:920px}
+.research-overview-grid article>h3{margin-top:24px}
+.lab-preview-section.section-blue{border-block:0}
+.people-directory{padding:48px 0 0}
+.people-directory>.shell{padding-bottom:32px}
+.people-section-band{padding-block:48px 60px}
+.people-section-band .flat-profile-lead{padding:0;border-bottom:0}
+.people-section-band .flat-group-heading{margin-top:0}
+.people-section-band .flat-fellows>.flat-profile:last-child{border-bottom:0;padding-bottom:0}
+.people-section-band .team-group{margin-top:0;padding-top:0;border-top:0}
+.people-section-band .student-list .member-card{background:var(--pale)}
+.portfolio-themes.theme-bands{padding:0}
+.theme-section-heading{padding-block:30px}
+.theme-section-heading .research-themes-label{font-size:1.75rem;letter-spacing:-.01em;line-height:1.3;text-transform:none;margin:0;color:var(--navy)}
+.theme-section-band .portfolio-theme{border-top:0;padding-block:56px 64px}
+.impact-area.impact-blue{background:#f0f5fb;border:0}
+.impact-area.impact-white{background:white;border:1px solid var(--line)}
+.lab-gallery-section.section-blue{border-block:0}
+.publications-intro.section-blue{max-width:none;margin:0;padding-block:48px 42px}
+.publications-intro.section-blue h1{margin:0}
+.publications-page .publication-library{padding-top:36px}
+.publication-year-group{padding:28px 26px 0;border-top:0;border-radius:4px;margin-bottom:22px}
+.publication-year-group:nth-child(odd){background:#f0f5fb}
+.publication-year-group:nth-child(even){background:white}
+.publication-member-list{font-size:1rem;line-height:1.5;margin:12px 0 0;color:var(--muted)}
+.publication-entry h3{overflow-wrap:anywhere}
+.publication-filters{grid-template-columns:minmax(0,2fr) minmax(110px,.6fr) minmax(160px,1fr) auto}
+@media(max-width:960px){.publication-filters{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:760px){.people-directory{padding-top:36px}.people-section-band{padding-block:36px 44px}.theme-section-heading{padding-block:24px}.theme-section-band .portfolio-theme{padding-block:36px 44px}.publications-intro.section-blue{padding-block:36px}.publication-year-group{padding:24px 20px 0}}
+@media(max-width:600px){.publication-filters{grid-template-columns:minmax(0,1fr)}}
+
+.publication-members { font-size: 1rem; line-height: 1.6; color: var(--muted); margin: 8px 0; }
