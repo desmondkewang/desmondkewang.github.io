@@ -582,3 +582,47 @@
 @media(max-width:600px){.publication-filters{grid-template-columns:minmax(0,1fr)}}
 
 .publication-members { font-size: 1rem; line-height: 1.6; color: var(--muted); margin: 8px 0; }
+
+
+/* A shared contact destination and integrated lab capabilities. */
+.editorial-roles{margin:0;padding-left:1.3em;list-style:disc}
+.editorial-roles li+li{margin-top:10px}
+.editorial-roles cite{font-style:normal}
+.home-students ul{row-gap:0}
+.home-students li{padding:12px 0;border-bottom:1px solid var(--line);font-size:1.125rem;line-height:1.6;color:var(--muted);overflow-wrap:anywhere}
+.team-preview h3{font-size:1.375rem;line-height:1.4}
+.lab-capability-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}
+.lab-capability{display:flex;flex-direction:column}
+.capability-media{padding:24px 24px 0}
+.capability-media>a{height:300px;aspect-ratio:auto}
+.capability-copy{padding:26px 26px 30px;height:auto}
+.capability-copy>p{font-size:1.125rem;line-height:1.7}
+.capability-copy .capability-reference{font-size:1rem;line-height:1.6}
+.capability-reference a{color:var(--blue);text-underline-offset:3px}
+.robotics-media>a{background:var(--navy)}
+.robotics-media img{object-fit:contain;image-orientation:from-image}
+.lab-working-layout{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.lab-working-photo{margin:0;min-width:0}
+.lab-working-photo img{aspect-ratio:4/3;object-fit:cover}
+.lab-working-photo figcaption{font-size:1rem;line-height:1.7;color:var(--muted);padding-top:16px}
+.lab-photo-attribution{display:block;margin-top:12px}
+.lab-working-layout .lab-practice-grid{display:block;padding-top:0;border-top:0}
+.lab-working-layout .lab-practice-grid article+article{margin-top:28px;padding-top:24px;border-top:1px solid var(--line)}
+.contact-cta{padding-block:36px}
+.contact-cta-inner{display:flex;justify-content:space-between;align-items:center;gap:24px}
+.contact-cta h2{margin:0;font-size:1.75rem;line-height:1.3}
+.unified-contact .contact-heading{max-width:900px}
+.unified-contact .contact-heading h2{margin:0;font-size:clamp(2.5rem,5vw,4rem);line-height:1.1}
+.unified-contact .contact-heading h2 span{color:var(--cyan)}
+.unified-contact .contact-heading p{max-width:none;margin-top:22px}
+.contact-paths{display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:42px}
+.contact-paths>div{min-width:0;border-top:1px solid #526078;padding-top:26px}
+.contact-paths h3{font-size:1.5rem;line-height:1.35;margin:0;color:white}
+.unified-contact .contact-paths p{margin-top:16px}
+.contact-resources{list-style:none;padding:0;margin:22px 0 0}
+.contact-resources li+li{margin-top:12px}
+.contact-resources a{font-size:1rem;line-height:1.6;color:var(--cyan);text-underline-offset:4px}
+.contact-actions{display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;border-top:1px solid #526078;margin-top:38px;padding-top:28px}
+.unified-contact .contact-actions p{margin:0;font-size:1rem;line-height:1.6;overflow-wrap:anywhere}
+@media(max-width:960px){.lab-capability-grid{gap:24px}.capability-media{padding:20px 20px 0}.capability-media>a{height:250px}.capability-copy{padding:24px 22px}.lab-working-layout{gap:30px}.contact-paths{gap:32px}}
+@media(max-width:760px){.lab-capability-grid,.lab-working-layout,.contact-paths{grid-template-columns:minmax(0,1fr)}.capability-media>a{height:auto;aspect-ratio:4/3}.robotics-media>a{aspect-ratio:3/4;max-height:440px}.lab-working-layout{gap:32px}.contact-cta-inner{align-items:flex-start;flex-direction:column}.contact-cta{padding-block:30px}.unified-contact{padding-block:48px}.contact-paths{margin-top:30px;gap:26px}.contact-actions{margin-top:30px}.home-students li{font-size:1.125rem}}
