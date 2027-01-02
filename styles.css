@@ -668,3 +668,6 @@
 .impact-funded .portfolio-crossref{margin:22px 0 0}
 .hero-copy>.hero-intro:last-child{margin-bottom:0}
 @media(max-width:960px){.impact-funded .portfolio-projects{grid-template-columns:minmax(0,1fr);gap:20px}}
+
+/* Show the mobile menu control only when its interaction is available. */
+@media(max-width:760px){.site-header .menu-toggle{display:none}.js .site-header .menu-toggle{display:flex}}
