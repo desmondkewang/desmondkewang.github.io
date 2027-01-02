@@ -640,3 +640,19 @@
 .portfolio-theme .theme-topic-list li{padding-left:.2rem;margin:0 0 8px}
 .portfolio-theme .theme-topic-list li:last-child{margin-bottom:0}
 .portfolio-theme .theme-topic-list li::marker{color:var(--blue)}
+
+/* Short application summaries with supporting figures alongside the text. */
+.impact-section .impact-heading{margin-bottom:30px}
+.impact-section .impact-heading>p{margin-top:18px;font-size:1.125rem;line-height:1.7}
+.impact-area.impact-compact{padding:28px;margin-top:20px}
+.impact-compact h3{font-size:1.625rem;line-height:1.3;margin-bottom:14px}
+.impact-summary.has-figure{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:start}
+.impact-compact .impact-intro{margin:0;font-size:1.125rem;line-height:1.7}
+.impact-compact .impact-figure{margin:0;min-width:0;width:100%}
+.impact-compact .portfolio-figure img{width:100%;height:auto;max-height:220px;object-fit:contain}
+.impact-compact .figure-image-link{padding:10px}
+.impact-compact .portfolio-evidence{margin-top:24px;padding-top:22px;gap:0}
+.impact-compact .portfolio-label{margin-bottom:14px}
+.impact-compact .portfolio-projects>li{padding:16px 20px}
+.impact-compact .portfolio-crossref{margin:18px 0 0}
+@media(max-width:760px){.impact-summary.has-figure{grid-template-columns:minmax(0,1fr);gap:22px}.impact-area.impact-compact{padding:24px 20px}.impact-compact h3{font-size:1.5rem}}
