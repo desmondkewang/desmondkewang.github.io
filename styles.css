@@ -634,3 +634,9 @@
 .motion-toggle{min-height:44px}
 .image-credit>.figure-credit,.image-credit>.capability-credit{margin-top:0}
 @media(max-width:380px){.animation-labels{padding-inline:0;gap:8px}}
+
+/* Concise topic lists are part of each research theme's overview. */
+.portfolio-theme .theme-topic-list{margin:20px 0 0;padding-left:1.35rem;color:var(--navy);font-size:1.125rem;line-height:1.5}
+.portfolio-theme .theme-topic-list li{padding-left:.2rem;margin:0 0 8px}
+.portfolio-theme .theme-topic-list li:last-child{margin-bottom:0}
+.portfolio-theme .theme-topic-list li::marker{color:var(--blue)}
