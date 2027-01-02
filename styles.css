@@ -656,3 +656,15 @@
 .impact-compact .portfolio-projects>li{padding:16px 20px}
 .impact-compact .portfolio-crossref{margin:18px 0 0}
 @media(max-width:760px){.impact-summary.has-figure{grid-template-columns:minmax(0,1fr);gap:22px}.impact-area.impact-compact{padding:24px 20px}.impact-compact h3{font-size:1.5rem}}
+
+/* Funding is grouped after the application summaries. */
+.impact-funded{margin-top:32px;padding-top:28px;border-top:1px solid var(--line)}
+.impact-funded>h3{font-size:1.75rem;line-height:1.3;margin:0 0 24px}
+.impact-funded .portfolio-projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.impact-funded .portfolio-projects>li{margin:0;background:white;min-width:0}
+.impact-funded .portfolio-projects h4{font-size:1.125rem;font-weight:700;line-height:1.5;letter-spacing:-.01em;margin:0 0 8px}
+.impact-funded .portfolio-projects h4 a{color:var(--navy);text-decoration-color:#aac2e5;text-underline-offset:4px}
+.impact-funded .portfolio-projects h4 a:hover{color:var(--blue)}
+.impact-funded .portfolio-crossref{margin:22px 0 0}
+.hero-copy>.hero-intro:last-child{margin-bottom:0}
+@media(max-width:960px){.impact-funded .portfolio-projects{grid-template-columns:minmax(0,1fr);gap:20px}}
